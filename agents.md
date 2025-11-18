@@ -5,8 +5,10 @@ The goal is to create a scripts that help to remove citations from word document
 Sample document is available in the sample folder
 
 # Usage
-- `uv run --with python-docx python scripts/clean_citations.py --input-dir sample --output-dir cleaned`
-- Cleaned copies are written to the `cleaned` folder; originals remain untouched.
+- Install the CLI locally: `uv pip install -e .` (run once).
+- Clean matching files in-place: `citations-clean -f 'sample/*.docx'`
+- Or process an entire directory: `citations-clean --input-dir sample --output-dir cleaned`
+- Cleaned copies are written alongside originals (with `_cleaned`) or to the `cleaned` folder; originals remain untouched.
 
 
 # Do

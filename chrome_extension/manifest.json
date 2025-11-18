@@ -1,0 +1,29 @@
+{
+  "manifest_version": 3,
+  "name": "Citation Cleaner",
+  "version": "0.1.0",
+  "description": "Remove inline citations and trailing “Works Cited” sections from Google Docs with one click.",
+  "action": {
+    "default_title": "Clean citations"
+  },
+  "background": {
+    "service_worker": "background.js",
+    "type": "module"
+  },
+  "permissions": [
+    "identity",
+    "scripting",
+    "activeTab"
+  ],
+  "host_permissions": [
+    "https://docs.google.com/document/*",
+    "https://docs.googleapis.com/*"
+  ],
+  "oauth2": {
+    "client_id": "REPLACE_WITH_OAUTH_CLIENT_ID.apps.googleusercontent.com",
+    "scopes": [
+      "https://www.googleapis.com/auth/documents"
+    ]
+  }
+}
+
